@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="940" height="565" preserveAspectRatio="xMinYMin meet" viewBox="0 0 940 565" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="940" height="565"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-565)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="940" height="565" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="35" y="521" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-weight: bold; font-size: 27px;fill: rgb(9%,17%,21%); stroke:none;" transform="translate(0,1042) scale(1,-1)">哪些频率支持同一个时差？</text>
+			<text x="36" y="491" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 15px;fill: rgb(30%,38%,43%); stroke:none;" transform="translate(0,982) scale(1,-1)">前 16 秒实录。把粗搜使用的 96 个频点按频率分成六组，观察各组对候选时差的贡献。</text>
+			<path d="M 35,472 L 905,472 Z" style="stroke: rgb(83%,87%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="39" y="409" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(9%,17%,21%); stroke:none;" transform="translate(0,818) scale(1,-1)">频率范围</text>
+			<text x="186.0" y="439" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(30%,38%,43%); stroke:none;" transform="translate(0,878) scale(1,-1)">次峰</text>
+			<text x="484.0" y="439" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(0%,42%,45%); stroke:none;" transform="translate(0,878) scale(1,-1)">主峰及其相邻候选（秒）</text>
+			<path d="M 254,429 L 879,429 Z" style="stroke: rgb(83%,87%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="176.82421875" y="406" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(9%,17%,21%); stroke:none;" transform="translate(0,812) scale(1,-1)">+1.22</text>
+			<text x="272.82421875" y="406" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(9%,17%,21%); stroke:none;" transform="translate(0,812) scale(1,-1)">+5.21</text>
+			<text x="362.82421875" y="406" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(9%,17%,21%); stroke:none;" transform="translate(0,812) scale(1,-1)">+5.22</text>
+			<text x="452.82421875" y="406" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(9%,17%,21%); stroke:none;" transform="translate(0,812) scale(1,-1)">+5.23</text>
+			<text x="542.82421875" y="406" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(0%,42%,45%); stroke:none;" transform="translate(0,812) scale(1,-1)">+5.24</text>
+			<text x="632.82421875" y="406" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(9%,17%,21%); stroke:none;" transform="translate(0,812) scale(1,-1)">+5.25</text>
+			<text x="722.82421875" y="406" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(9%,17%,21%); stroke:none;" transform="translate(0,812) scale(1,-1)">+5.26</text>
+			<text x="812.82421875" y="406" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-weight: bold; font-size: 16px;fill: rgb(9%,17%,21%); stroke:none;" transform="translate(0,812) scale(1,-1)">+5.27</text>
+			<text x="39" y="368" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 14px;fill: rgb(9%,17%,21%); stroke:none;" transform="translate(0,736) scale(1,-1)">0.19–1.34 kHz</text>
+			<rect x="158" y="359" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(89%,94%,93%); fill-rule: evenodd;"/>
+			<text x="191.7900390625" y="369" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 14px;fill: rgb(9%,17%,21%); stroke:none;" transform="translate(0,738) scale(1,-1)">62</text>
+			<rect x="254" y="359" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,93%,92%); fill-rule: evenodd;"/>
+			<rect x="344" y="359" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(79%,89%,87%); fill-rule: evenodd;"/>
+			<rect x="434" y="359" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(53%,73%,71%); fill-rule: evenodd;"/>
+			<rect x="524" y="359" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(24%,53%,52%); fill-rule: evenodd;"/>
+			<text x="553.68505859375" y="369" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 14px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,738) scale(1,-1)">699</text>
+			<rect x="614" y="359" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(37%,63%,61%); fill-rule: evenodd;"/>
+			<rect x="704" y="359" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(71%,85%,82%); fill-rule: evenodd;"/>
+			<rect x="794" y="359" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(86%,92%,91%); fill-rule: evenodd;"/>
+			<text x="39" y="333" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 14px;fill: rgb(9%,17%,21%); stroke:none;" transform="translate(0,666) scale(1,-1)">1.42–2.56 kHz</text>
+			<rect x="158" y="324" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,95%); fill-rule: evenodd;"/>
+			<text x="191.7900390625" y="334" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 14px;fill: rgb(9%,17%,21%); stroke:none;" transform="translate(0,668) scale(1,-1)">31</text>
+			<rect x="254" y="324" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,93%,93%); fill-rule: evenodd;"/>
+			<rect x="344" y="324" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(74%,86%,84%); fill-rule: evenodd;"/>
+			<rect x="434" y="324" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(32%,60%,58%); fill-rule: evenodd;"/>
+			<rect x="524" y="324" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(1%,34%,36%); fill-rule: evenodd;"/>
+			<text x="549.580078125" y="334" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 14px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,668) scale(1,-1)">1035</text>
+			<rect x="614" y="324" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(17%,47%,47%); fill-rule: evenodd;"/>
+			<rect x="704" y="324" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,80%,77%); fill-rule: evenodd;"/>
+			<rect x="794" y="324" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(87%,92%,92%); fill-rule: evenodd;"/>
+			<text x="39" y="298" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 14px;fill: rgb(9%,17%,21%); stroke:none;" transform="translate(0,596) scale(1,-1)">2.64–3.80 kHz</text>
+			<rect x="158" y="289" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,93%,93%); fill-rule: evenodd;"/>
+			<text x="191.7900390625" y="299" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 14px;fill: rgb(9%,17%,21%); stroke:none;" transform="translate(0,598) scale(1,-1)">71</text>
+			<rect x="254" y="289" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(90%,94%,94%); fill-rule: evenodd;"/>
+			<rect x="344" y="289" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(77%,88%,86%); fill-rule: evenodd;"/>
+			<rect x="434" y="289" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(40%,65%,63%); fill-rule: evenodd;"/>
+			<rect x="524" y="289" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(10%,42%,43%); fill-rule: evenodd;"/>
+			<text x="553.68505859375" y="299" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 14px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,598) scale(1,-1)">898</text>
+			<rect x="614" y="289" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(22%,52%,51%); fill-rule: evenodd;"/>
+			<rect x="704" y="289" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(62%,79%,77%); fill-rule: evenodd;"/>
+			<rect x="794" y="289" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(84%,91%,90%); fill-rule: evenodd;"/>
+			<text x="39" y="263" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 14px;fill: rgb(9%,17%,21%); stroke:none;" transform="translate(0,526) scale(1,-1)">3.88–5.03 kHz</text>
+			<rect x="158" y="254" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(89%,93%,93%); fill-rule: evenodd;"/>
+			<text x="191.7900390625" y="264" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 14px;fill: rgb(9%,17%,21%); stroke:none;" transform="translate(0,528) scale(1,-1)">65</text>
+			<rect x="254" y="254" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(89%,94%,93%); fill-rule: evenodd;"/>
+			<rect x="344" y="254" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(80%,89%,88%); fill-rule: evenodd;"/>
+			<rect x="434" y="254" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(48%,70%,68%); fill-rule: evenodd;"/>
+			<rect x="524" y="254" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(16%,47%,47%); fill-rule: evenodd;"/>
+			<text x="553.68505859375" y="264" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 14px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,528) scale(1,-1)">814</text>
+			<rect x="614" y="254" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,56%,54%); fill-rule: evenodd;"/>
+			<rect x="704" y="254" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(66%,82%,79%); fill-rule: evenodd;"/>
+			<rect x="794" y="254" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(86%,92%,91%); fill-rule: evenodd;"/>
+			<text x="39" y="228" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 14px;fill: rgb(9%,17%,21%); stroke:none;" transform="translate(0,456) scale(1,-1)">5.11–6.25 kHz</text>
+			<rect x="158" y="219" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(90%,94%,94%); fill-rule: evenodd;"/>
+			<text x="191.7900390625" y="229" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 14px;fill: rgb(9%,17%,21%); stroke:none;" transform="translate(0,458) scale(1,-1)">53</text>
+			<rect x="254" y="219" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(89%,94%,93%); fill-rule: evenodd;"/>
+			<rect x="344" y="219" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(75%,87%,85%); fill-rule: evenodd;"/>
+			<rect x="434" y="219" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(40%,65%,63%); fill-rule: evenodd;"/>
+			<rect x="524" y="219" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,44%,44%); fill-rule: evenodd;"/>
+			<text x="553.68505859375" y="229" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 14px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,458) scale(1,-1)">868</text>
+			<rect x="614" y="219" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(21%,51%,50%); fill-rule: evenodd;"/>
+			<rect x="704" y="219" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(57%,76%,73%); fill-rule: evenodd;"/>
+			<rect x="794" y="219" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(80%,89%,88%); fill-rule: evenodd;"/>
+			<text x="39" y="193" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 14px;fill: rgb(9%,17%,21%); stroke:none;" transform="translate(0,386) scale(1,-1)">6.33–7.48 kHz</text>
+			<rect x="158" y="184" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(89%,94%,93%); fill-rule: evenodd;"/>
+			<text x="191.7900390625" y="194" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 14px;fill: rgb(9%,17%,21%); stroke:none;" transform="translate(0,388) scale(1,-1)">63</text>
+			<rect x="254" y="184" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(89%,94%,93%); fill-rule: evenodd;"/>
+			<rect x="344" y="184" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(81%,90%,89%); fill-rule: evenodd;"/>
+			<rect x="434" y="184" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(59%,77%,75%); fill-rule: evenodd;"/>
+			<rect x="524" y="184" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(31%,59%,57%); fill-rule: evenodd;"/>
+			<text x="553.68505859375" y="194" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 14px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,388) scale(1,-1)">604</text>
+			<rect x="614" y="184" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(44%,67%,65%); fill-rule: evenodd;"/>
+			<rect x="704" y="184" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(75%,87%,85%); fill-rule: evenodd;"/>
+			<rect x="794" y="184" width="85" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(90%,94%,94%); fill-rule: evenodd;"/>
+			<path d="M 38,170 L 905,170 Z" style="stroke: rgb(83%,87%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="39" y="142" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(9%,17%,21%); stroke:none;" transform="translate(0,284) scale(1,-1)">六组合计</text>
+			<text x="182.725830078125" y="142" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 15px;fill: rgb(9%,17%,21%); stroke:none;" transform="translate(0,284) scale(1,-1)">7.0%</text>
+			<text x="278.725830078125" y="142" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 15px;fill: rgb(9%,17%,21%); stroke:none;" transform="translate(0,284) scale(1,-1)">7.5%</text>
+			<text x="364.32763671875" y="142" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 15px;fill: rgb(9%,17%,21%); stroke:none;" transform="translate(0,284) scale(1,-1)">21.5%</text>
+			<text x="454.32763671875" y="142" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 15px;fill: rgb(9%,17%,21%); stroke:none;" transform="translate(0,284) scale(1,-1)">57.1%</text>
+			<text x="538.373046875" y="142" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(0%,42%,45%); stroke:none;" transform="translate(0,284) scale(1,-1)">100.0%</text>
+			<text x="634.32763671875" y="142" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 15px;fill: rgb(9%,17%,21%); stroke:none;" transform="translate(0,284) scale(1,-1)">80.2%</text>
+			<text x="724.32763671875" y="142" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 15px;fill: rgb(9%,17%,21%); stroke:none;" transform="translate(0,284) scale(1,-1)">35.3%</text>
+			<text x="814.32763671875" y="142" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 15px;fill: rgb(9%,17%,21%); stroke:none;" transform="translate(0,284) scale(1,-1)">12.2%</text>
+			<text x="39" y="96" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(30%,38%,43%); stroke:none;" transform="translate(0,192) scale(1,-1)">频带得分</text>
+			<rect x="118" y="97" width="2.019999999999996" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(95%,97%,97%); fill-rule: evenodd;"/>
+			<rect x="120" y="97" width="2.019999999999996" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<rect x="122" y="97" width="2.019999999999996" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,95%); fill-rule: evenodd;"/>
+			<rect x="124" y="97" width="2.019999999999996" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,95%,94%); fill-rule: evenodd;"/>
+			<rect x="126" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(89%,94%,93%); fill-rule: evenodd;"/>
+			<rect x="128" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,93%,92%); fill-rule: evenodd;"/>
+			<rect x="130" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(86%,92%,92%); fill-rule: evenodd;"/>
+			<rect x="132" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(85%,92%,91%); fill-rule: evenodd;"/>
+			<rect x="134" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(83%,91%,90%); fill-rule: evenodd;"/>
+			<rect x="136" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(82%,90%,89%); fill-rule: evenodd;"/>
+			<rect x="138" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(80%,89%,88%); fill-rule: evenodd;"/>
+			<rect x="140" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(79%,89%,87%); fill-rule: evenodd;"/>
+			<rect x="142" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(78%,88%,86%); fill-rule: evenodd;"/>
+			<rect x="144" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(76%,87%,85%); fill-rule: evenodd;"/>
+			<rect x="146" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(75%,86%,85%); fill-rule: evenodd;"/>
+			<rect x="148" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,86%,84%); fill-rule: evenodd;"/>
+			<rect x="150" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(72%,85%,83%); fill-rule: evenodd;"/>
+			<rect x="152" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(70%,84%,82%); fill-rule: evenodd;"/>
+			<rect x="154" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(68%,83%,81%); fill-rule: evenodd;"/>
+			<rect x="156" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,82%,80%); fill-rule: evenodd;"/>
+			<rect x="158" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(65%,81%,79%); fill-rule: evenodd;"/>
+			<rect x="160" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,80%,78%); fill-rule: evenodd;"/>
+			<rect x="162" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(62%,79%,77%); fill-rule: evenodd;"/>
+			<rect x="164" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(60%,78%,75%); fill-rule: evenodd;"/>
+			<rect x="166" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(58%,77%,74%); fill-rule: evenodd;"/>
+			<rect x="168" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(57%,76%,73%); fill-rule: evenodd;"/>
+			<rect x="170" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(55%,74%,72%); fill-rule: evenodd;"/>
+			<rect x="172" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(53%,73%,71%); fill-rule: evenodd;"/>
+			<rect x="174" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(52%,72%,70%); fill-rule: evenodd;"/>
+			<rect x="176" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(50%,71%,69%); fill-rule: evenodd;"/>
+			<rect x="178" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(48%,70%,68%); fill-rule: evenodd;"/>
+			<rect x="180" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(46%,69%,67%); fill-rule: evenodd;"/>
+			<rect x="182" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(45%,68%,66%); fill-rule: evenodd;"/>
+			<rect x="184" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(43%,67%,65%); fill-rule: evenodd;"/>
+			<rect x="186" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(41%,66%,64%); fill-rule: evenodd;"/>
+			<rect x="188" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(40%,65%,63%); fill-rule: evenodd;"/>
+			<rect x="190" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(38%,64%,62%); fill-rule: evenodd;"/>
+			<rect x="192" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(36%,63%,60%); fill-rule: evenodd;"/>
+			<rect x="194" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(35%,61%,59%); fill-rule: evenodd;"/>
+			<rect x="196" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(33%,60%,58%); fill-rule: evenodd;"/>
+			<rect x="198" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(31%,59%,57%); fill-rule: evenodd;"/>
+			<rect x="200" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(30%,58%,57%); fill-rule: evenodd;"/>
+			<rect x="202" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(29%,58%,56%); fill-rule: evenodd;"/>
+			<rect x="204" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(28%,57%,55%); fill-rule: evenodd;"/>
+			<rect x="206" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(27%,56%,55%); fill-rule: evenodd;"/>
+			<rect x="208" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(26%,55%,54%); fill-rule: evenodd;"/>
+			<rect x="210" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(25%,54%,53%); fill-rule: evenodd;"/>
+			<rect x="212" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(24%,54%,52%); fill-rule: evenodd;"/>
+			<rect x="214" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(23%,53%,52%); fill-rule: evenodd;"/>
+			<rect x="216" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(22%,52%,51%); fill-rule: evenodd;"/>
+			<rect x="218" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(21%,51%,50%); fill-rule: evenodd;"/>
+			<rect x="220" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,50%,50%); fill-rule: evenodd;"/>
+			<rect x="222" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,49%,49%); fill-rule: evenodd;"/>
+			<rect x="224" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(18%,49%,48%); fill-rule: evenodd;"/>
+			<rect x="226" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(17%,48%,48%); fill-rule: evenodd;"/>
+			<rect x="228" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(16%,47%,47%); fill-rule: evenodd;"/>
+			<rect x="230" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(15%,46%,46%); fill-rule: evenodd;"/>
+			<rect x="232" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,45%,45%); fill-rule: evenodd;"/>
+			<rect x="234" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,44%,45%); fill-rule: evenodd;"/>
+			<rect x="236" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,44%,44%); fill-rule: evenodd;"/>
+			<rect x="238" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(11%,43%,43%); fill-rule: evenodd;"/>
+			<rect x="240" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(10%,42%,43%); fill-rule: evenodd;"/>
+			<rect x="242" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,41%,42%); fill-rule: evenodd;"/>
+			<rect x="244" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,40%,41%); fill-rule: evenodd;"/>
+			<rect x="246" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,39%,40%); fill-rule: evenodd;"/>
+			<rect x="248" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(6%,39%,40%); fill-rule: evenodd;"/>
+			<rect x="250" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(5%,38%,39%); fill-rule: evenodd;"/>
+			<rect x="252" y="97" width="2.0200000000000102" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(4%,37%,38%); fill-rule: evenodd;"/>
+			<rect x="254" y="97" width="2.019999999999982" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,36%,38%); fill-rule: evenodd;"/>
+			<rect x="256" y="97" width="2.019999999999982" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(2%,35%,37%); fill-rule: evenodd;"/>
+			<rect x="258" y="97" width="2.019999999999982" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(1%,34%,36%); fill-rule: evenodd;"/>
+			<rect x="260" y="97" width="2.019999999999982" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,34%,36%); fill-rule: evenodd;"/>
+			<text x="118" y="75" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 12px;fill: rgb(30%,38%,43%); stroke:none;" transform="translate(0,150) scale(1,-1)">0</text>
+			<text x="230.962890625" y="75" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 12px;fill: rgb(30%,38%,43%); stroke:none;" transform="translate(0,150) scale(1,-1)">1,050</text>
+			<text x="299" y="96" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 15px;fill: rgb(30%,38%,43%); stroke:none;" transform="translate(0,192) scale(1,-1)">颜色越深，该频带对这个时差的支持越强。六组共用同一色标。</text>
+			<text x="299" y="74" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 14px;fill: rgb(30%,38%,43%); stroke:none;" transform="translate(0,148) scale(1,-1)">合计以主峰总分为 100%。次峰取主峰 ±0.15 秒以外的最高分。</text>
+			<path d="M 35,56 L 905,56 Z" style="stroke: rgb(83%,87%,88%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="38" y="25" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-weight: bold; font-size: 18px;fill: rgb(0%,42%,45%); stroke:none;" transform="translate(0,50) scale(1,-1)">在全部 2,589 个候选时差中，六个频带各自的最高分都落在 +5.24 秒。</text>
+		</g>
+	</g>
+</svg>

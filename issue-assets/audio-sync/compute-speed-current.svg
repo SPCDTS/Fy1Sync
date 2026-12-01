@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="950" height="601" preserveAspectRatio="xMinYMin meet" viewBox="0 0 950 601" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="950" height="601"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-601)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="950" height="601" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="36" y="556" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-weight: bold; font-size: 28px;fill: rgb(8%,17%,22%); stroke:none;" transform="translate(0,1112) scale(1,-1)">算出一次时差要多久？</text>
+			<text x="37" y="525" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 16px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,1050) scale(1,-1)">从内存中的音频采样或画面像素开始，计入提取特征和搜索时差的耗时。</text>
+			<path d="M 36,507 L 914,507 Z" style="stroke: rgb(84%,88%,91%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="37" y="471" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,942) scale(1,-1)">输入时长</text>
+			<text x="135" y="471" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,942) scale(1,-1)">匹配方法</text>
+			<text x="245" y="471" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(8%,17%,22%); stroke:none;" transform="translate(0,942) scale(1,-1)">计算耗时（毫秒）</text>
+			<text x="728.0" y="471" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(8%,17%,22%); stroke:none;" transform="translate(0,942) scale(1,-1)">中位数</text>
+			<text x="849.439453125" y="471" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-weight: bold; font-size: 14px;fill: rgb(8%,17%,22%); stroke:none;" transform="translate(0,942) scale(1,-1)">最小–最大</text>
+			<path d="M 245,438 L 245,109 Z" style="stroke: rgb(72%,79%,81%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="241.4814453125" y="444" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 12px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,888) scale(1,-1)">0</text>
+			<path d="M 344.555556,438 L 344.555556,109 Z" style="stroke: rgb(87%,90%,92%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="333.99989149305554" y="444" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 12px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,888) scale(1,-1)">100</text>
+			<path d="M 444.111111,438 L 444.111111,109 Z" style="stroke: rgb(87%,90%,92%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="433.5554470486111" y="444" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 12px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,888) scale(1,-1)">200</text>
+			<path d="M 543.666667,438 L 543.666667,109 Z" style="stroke: rgb(87%,90%,92%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="533.1110026041666" y="444" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 12px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,888) scale(1,-1)">300</text>
+			<path d="M 643.222222,438 L 643.222222,109 Z" style="stroke: rgb(87%,90%,92%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="632.6665581597222" y="444" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 12px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,888) scale(1,-1)">400</text>
+			<path d="M 693,438 L 693,109 Z" style="stroke: rgb(87%,90%,92%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="682.4443359375" y="444" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 12px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,888) scale(1,-1)">450</text>
+			<text x="37" y="382" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-weight: bold; font-size: 19px;fill: rgb(8%,17%,22%); stroke:none;" transform="translate(0,764) scale(1,-1)">6.4 秒</text>
+			<text x="135" y="409" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(0%,42%,45%); stroke:none;" transform="translate(0,818) scale(1,-1)">音频匹配</text>
+			<path d="M 291.059278,414 L 305.551282,414 Z" style="stroke: rgb(0%,42%,45%); stroke-linecap: butt; stroke-width: 2.3;"/>
+			<path d="M 291.059278,418 L 291.059278,410 Z" style="stroke: rgb(0%,42%,45%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 305.551282,418 L 305.551282,410 Z" style="stroke: rgb(0%,42%,45%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<circle cx="294.5492977777774" cy="414" r="4.8" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(0%,42%,45%); fill-rule: evenodd;"/>
+			<text x="737.9638671875" y="409" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(8%,17%,22%); stroke:none;" transform="translate(0,818) scale(1,-1)">49.8</text>
+			<text x="849.439453125" y="409" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 14px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,818) scale(1,-1)">46.3–60.8</text>
+			<text x="135" y="377" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(32%,40%,52%); stroke:none;" transform="translate(0,754) scale(1,-1)">画面 15 fps</text>
+			<path d="M 284.259733,382 L 311.610631,382 Z" style="stroke: rgb(32%,40%,52%); stroke-linecap: butt; stroke-width: 2.3;"/>
+			<path d="M 284.259733,386 L 284.259733,378 Z" style="stroke: rgb(32%,40%,52%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 311.610631,386 L 311.610631,378 Z" style="stroke: rgb(32%,40%,52%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<circle cx="296.66863644444174" cy="382" r="4.8" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(32%,40%,52%); fill-rule: evenodd;"/>
+			<text x="737.9638671875" y="377" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(8%,17%,22%); stroke:none;" transform="translate(0,754) scale(1,-1)">51.9</text>
+			<text x="849.439453125" y="377" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 14px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,754) scale(1,-1)">39.4–66.9</text>
+			<text x="135" y="345" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(60%,32%,11%); stroke:none;" transform="translate(0,690) scale(1,-1)">画面 30 fps</text>
+			<path d="M 327.432199,350 L 457.090567,350 Z" style="stroke: rgb(60%,32%,11%); stroke-linecap: butt; stroke-width: 2.3;"/>
+			<path d="M 327.432199,354 L 327.432199,346 Z" style="stroke: rgb(60%,32%,11%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 457.090567,354 L 457.090567,346 Z" style="stroke: rgb(60%,32%,11%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<circle cx="366.4130773333326" cy="350" r="4.8" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(60%,32%,11%); fill-rule: evenodd;"/>
+			<text x="728.71337890625" y="345" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(8%,17%,22%); stroke:none;" transform="translate(0,690) scale(1,-1)">122.0</text>
+			<text x="841.2294921875" y="345" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 14px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,690) scale(1,-1)">82.8–213.0</text>
+			<path d="M 36,325 L 914,325 Z" style="stroke: rgb(84%,88%,91%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="37" y="267" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-weight: bold; font-size: 19px;fill: rgb(8%,17%,22%); stroke:none;" transform="translate(0,534) scale(1,-1)">9 秒</text>
+			<text x="135" y="294" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(0%,42%,45%); stroke:none;" transform="translate(0,588) scale(1,-1)">音频匹配</text>
+			<path d="M 305.030308,299 L 323.784384,299 Z" style="stroke: rgb(0%,42%,45%); stroke-linecap: butt; stroke-width: 2.3;"/>
+			<path d="M 305.030308,303 L 305.030308,295 Z" style="stroke: rgb(0%,42%,45%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 323.784384,303 L 323.784384,295 Z" style="stroke: rgb(0%,42%,45%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<circle cx="309.6940871111138" cy="299" r="4.8" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(0%,42%,45%); fill-rule: evenodd;"/>
+			<text x="737.9638671875" y="294" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(8%,17%,22%); stroke:none;" transform="translate(0,588) scale(1,-1)">65.0</text>
+			<text x="849.439453125" y="294" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 14px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,588) scale(1,-1)">60.3–79.1</text>
+			<text x="135" y="262" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(32%,40%,52%); stroke:none;" transform="translate(0,524) scale(1,-1)">画面 15 fps</text>
+			<path d="M 303.556587,267 L 362.503332,267 Z" style="stroke: rgb(32%,40%,52%); stroke-linecap: butt; stroke-width: 2.3;"/>
+			<path d="M 303.556587,271 L 303.556587,263 Z" style="stroke: rgb(32%,40%,52%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 362.503332,271 L 362.503332,263 Z" style="stroke: rgb(32%,40%,52%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<circle cx="325.4406897777749" cy="267" r="4.8" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(32%,40%,52%); fill-rule: evenodd;"/>
+			<text x="737.9638671875" y="262" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(8%,17%,22%); stroke:none;" transform="translate(0,524) scale(1,-1)">80.8</text>
+			<text x="841.2294921875" y="262" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 14px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,524) scale(1,-1)">58.8–118.0</text>
+			<text x="135" y="230" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(60%,32%,11%); stroke:none;" transform="translate(0,460) scale(1,-1)">画面 30 fps</text>
+			<path d="M 377.517604,235 L 585.76214,235 Z" style="stroke: rgb(60%,32%,11%); stroke-linecap: butt; stroke-width: 2.3;"/>
+			<path d="M 377.517604,239 L 377.517604,231 Z" style="stroke: rgb(60%,32%,11%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 585.76214,239 L 585.76214,231 Z" style="stroke: rgb(60%,32%,11%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<circle cx="443.528711111112" cy="235" r="4.8" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(60%,32%,11%); fill-rule: evenodd;"/>
+			<text x="728.71337890625" y="230" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(8%,17%,22%); stroke:none;" transform="translate(0,460) scale(1,-1)">199.4</text>
+			<text x="833.01953125" y="230" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 14px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,460) scale(1,-1)">133.1–342.3</text>
+			<path d="M 36,210 L 914,210 Z" style="stroke: rgb(84%,88%,91%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="37" y="152" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-weight: bold; font-size: 19px;fill: rgb(8%,17%,22%); stroke:none;" transform="translate(0,304) scale(1,-1)">12 秒</text>
+			<text x="135" y="179" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(0%,42%,45%); stroke:none;" transform="translate(0,358) scale(1,-1)">音频匹配</text>
+			<path d="M 336.77947,184 L 358.620565,184 Z" style="stroke: rgb(0%,42%,45%); stroke-linecap: butt; stroke-width: 2.3;"/>
+			<path d="M 336.77947,188 L 336.77947,180 Z" style="stroke: rgb(0%,42%,45%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 358.620565,188 L 358.620565,180 Z" style="stroke: rgb(0%,42%,45%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<circle cx="340.26152533333465" cy="184" r="4.8" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(0%,42%,45%); fill-rule: evenodd;"/>
+			<text x="737.9638671875" y="179" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(8%,17%,22%); stroke:none;" transform="translate(0,358) scale(1,-1)">95.7</text>
+			<text x="841.2294921875" y="179" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 14px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,358) scale(1,-1)">92.2–114.1</text>
+			<text x="135" y="147" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(32%,40%,52%); stroke:none;" transform="translate(0,294) scale(1,-1)">画面 15 fps</text>
+			<path d="M 326.651982,152 L 404.85536,152 Z" style="stroke: rgb(32%,40%,52%); stroke-linecap: butt; stroke-width: 2.3;"/>
+			<path d="M 326.651982,156 L 326.651982,148 Z" style="stroke: rgb(32%,40%,52%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 404.85536,156 L 404.85536,148 Z" style="stroke: rgb(32%,40%,52%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<circle cx="354.1466382222211" cy="152" r="4.8" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(32%,40%,52%); fill-rule: evenodd;"/>
+			<text x="728.71337890625" y="147" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(8%,17%,22%); stroke:none;" transform="translate(0,294) scale(1,-1)">109.6</text>
+			<text x="841.2294921875" y="147" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 14px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,294) scale(1,-1)">82.0–160.6</text>
+			<text x="135" y="115" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(60%,32%,11%); stroke:none;" transform="translate(0,230) scale(1,-1)">画面 30 fps</text>
+			<path d="M 437.563143,120 L 672.647161,120 Z" style="stroke: rgb(60%,32%,11%); stroke-linecap: butt; stroke-width: 2.3;"/>
+			<path d="M 437.563143,124 L 437.563143,116 Z" style="stroke: rgb(60%,32%,11%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 672.647161,124 L 672.647161,116 Z" style="stroke: rgb(60%,32%,11%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<circle cx="536.8551751111108" cy="120" r="4.8" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1.1; fill: rgb(60%,32%,11%); fill-rule: evenodd;"/>
+			<text x="728.71337890625" y="115" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(8%,17%,22%); stroke:none;" transform="translate(0,230) scale(1,-1)">293.2</text>
+			<text x="833.01953125" y="115" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 14px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,230) scale(1,-1)">193.4–429.6</text>
+			<path d="M 36,96 L 914,96 Z" style="stroke: rgb(84%,88%,91%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="37" y="66" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(8%,17%,22%); stroke:none;" transform="translate(0,132) scale(1,-1)">圆点是中位数，横线是本组最快到最慢的范围。右侧数值均为毫秒。</text>
+			<text x="37" y="38" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 14px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,76) scale(1,-1)">每组 3 个片段，各测 5 次。画面按标注帧率取样，音频采样率为 16 kHz。</text>
+			<text x="37" y="16" style="font-family: Microsoft YaHei, Noto Sans SC, sans-serif; font-size: 13px;fill: rgb(27%,36%,43%); stroke:none;" transform="translate(0,32) scale(1,-1)">AMD Ryzen 9 7950X，Node 24.15.0。</text>
+		</g>
+	</g>
+</svg>
